@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — NTS Soft Co., Ltd.</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f6fa;
+      --card: #ffffff;
+      --text: #16181d;
+      --muted: #6b7280;
+      --accent: #5865f2;
+      --border: rgba(0, 0, 0, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1117;
+        --card: #1a1d26;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #6c77ff;
+        --border: rgba(255, 255, 255, 0.1);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    h1 { margin: 0; font-size: 24px; }
+    select {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 6px 10px;
+      font-size: 13px;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 20px;
+    }
+    h2 {
+      font-size: 16px;
+      margin: 22px 0 8px;
+    }
+    p { margin: 0 0 10px; font-size: 14px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="topbar">
+      <h1 id="title">Privacy Policy</h1>
+      <select id="langSelect" aria-label="Language">
+        <option value="en">English</option>
+        <option value="ko">한국어</option>
+      </select>
+    </div>
+    <p class="meta" id="meta"></p>
+    <div id="content"></div>
+    <footer>
+      <span id="company">NTS Soft Co., Ltd.</span>
+      <span><a href="./support.html" id="supportLink">Support</a> · <a href="mailto:developer@nts-soft.com">developer@nts-soft.com</a></span>
+    </footer>
+  </main>
+
+  <script>
+    const EFFECTIVE_DATE = "2026-12-24";
+    const DOCS = {
+      en: {
+        title: "Privacy Policy",
+        company: "NTS Soft Co., Ltd.",
+        supportLink: "Support",
+        meta: `Applies to all apps and browser extensions published by NTS Soft Co., Ltd. · Effective ${EFFECTIVE_DATE}`,
+        sections: [
+          ["1. No Personal Data Collection", "Our apps and browser extensions (including PageGlide and future releases) do not collect, track, sell, or transmit your personal information, browsing history, passwords, or payment details to our servers. We do not operate a backend analytics or tracking server."],
+          ["2. Local-Only Storage & Deletion", "Your preferences, saved website domains, offline items, and user-configured webhook URLs are stored locally on your device only. You can delete individual items inside the app/extension at any time, or remove all stored data by uninstalling the app."],
+          ["3. User-Initiated External Transfers", "When you explicitly configure an external destination (such as a Discord, ntfy, or custom HTTPS webhook URL) and tap a send action, the app sends the requested content (such as page title, URL, scroll progress, and an optional short text fragment if enabled) directly from your device to the destination you specified. No data passes through NTS Soft Co., Ltd. servers."],
+          ["4. In-App Purchases", "Purchases and purchase restorations are processed solely by Apple App Store (StoreKit) or Google Play. We do not receive or store your credit card or billing information."],
+          ["5. Contact", "If you have questions about this Privacy Policy, please contact us at developer@nts-soft.com."]
+        ]
+      },
+      ko: {
+        title: "개인정보 처리방침",
+        company: "엔티에스소프트(주) (NTS Soft Co., Ltd.)",
+        supportLink: "고객지원",
+        meta: `엔티에스소프트(주)가 제공하는 모든 앱 및 브라우저 확장 프로그램에 적용됩니다 · 시행일: ${EFFECTIVE_DATE}`,
+        sections: [
+          ["1. 개인정보를 수집하지 않습니다", "엔티에스소프트(주)의 앱 및 확장 프로그램(PageGlide 등)은 사용자의 개인정보, 브라우징 기록, 비밀번호, 결제 정보를 당사 서버로 수집·저장·추적·제공하지 않습니다. 별도의 분석 또는 추적 서버를 운영하지 않습니다."],
+          ["2. 기기 내 로컬 저장 및 삭제", "사용자 설정, 저장된 사이트 목록, 오프라인 보관 항목 및 사용자가 직접 입력한 Webhook URL은 오직 사용자 기기 내부에만 저장됩니다. 앱/확장 내에서 언제든 개별 삭제할 수 있으며, 앱 삭제 시 모든 로컬 데이터가 함께 삭제됩니다."],
+          ["3. 사용자 주도의 외부 전송", "사용자가 직접 외부 수신 주소(Discord, ntfy 또는 커스텀 HTTPS Webhook URL 등)를 등록하고 전송 버튼을 누른 경우에 한해, 페이지 제목·URL·진행률(이어보기 위치 옵션 활성화 시 본문 일부 구절 포함)이 사용자 기기에서 지정된 수신 주소로 직접 전송됩니다. 당사 서버를 경유하지 않습니다."],
+          ["4. 인앱결제", "유료 결제 및 구매 복원은 Apple App Store(StoreKit) 또는 Google Play에서 직접 처리되며, 당사는 사용자의 결제 수단 정보를 열람하거나 저장하지 않습니다."],
+          ["5. 문의처", "개인정보 처리방침과 관련한 문의는 developer@nts-soft.com 으로 연락해 주시기 바랍니다."]
+        ]
+      }
+    };
+
+    function detectLang() {
+      return (navigator.language || "en").toLowerCase().startsWith("ko") ? "ko" : "en";
+    }
+
+    function render(lang) {
+      const doc = DOCS[lang] || DOCS.en;
+      document.documentElement.lang = lang;
+      document.title = `${doc.title} — NTS Soft Co., Ltd.`;
+      document.getElementById("title").textContent = doc.title;
+      document.getElementById("meta").textContent = doc.meta;
+      document.getElementById("company").textContent = doc.company;
+      document.getElementById("supportLink").textContent = doc.supportLink;
+      document.getElementById("langSelect").value = lang;
+
+      const box = document.getElementById("content");
+      box.innerHTML = "";
+      for (const [heading, body] of doc.sections) {
+        const h2 = document.createElement("h2");
+        h2.textContent = heading;
+        const p = document.createElement("p");
+        p.textContent = body;
+        box.append(h2, p);
+      }
+    }
+
+    document.getElementById("langSelect").addEventListener("change", (e) => render(e.target.value));
+    render(detectLang());
+  </script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — NTS Soft Co., Ltd.</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f6fa;
+      --card: #ffffff;
+      --text: #16181d;
+      --muted: #6b7280;
+      --accent: #5865f2;
+      --border: rgba(0, 0, 0, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1117;
+        --card: #1a1d26;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #6c77ff;
+        --border: rgba(255, 255, 255, 0.1);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0; font-size: 24px; }
+    select {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 6px 10px;
+      font-size: 13px;
+    }
+    .lead { font-size: 14px; color: var(--muted); margin: 0 0 20px; }
+    .mail-btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 11px 18px;
+      border-radius: 12px;
+      margin-bottom: 22px;
+    }
+    h2 { font-size: 16px; margin: 20px 0 8px; }
+    p { margin: 0 0 10px; font-size: 14px; }
+    a { color: var(--accent); text-decoration: none; }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="topbar">
+      <h1 id="title">Support</h1>
+      <select id="langSelect" aria-label="Language">
+        <option value="en">English</option>
+        <option value="ko">한국어</option>
+      </select>
+    </div>
+    <p class="lead" id="lead"></p>
+    <a class="mail-btn" href="mailto:developer@nts-soft.com">developer@nts-soft.com</a>
+    <div id="faq"></div>
+    <footer>
+      <span id="company">NTS Soft Co., Ltd.</span>
+      <span><a href="./privacy.html" id="privacyLink">Privacy Policy</a></span>
+    </footer>
+  </main>
+
+  <script>
+    const DOCS = {
+      en: {
+        title: "App Support",
+        company: "NTS Soft Co., Ltd.",
+        privacyLink: "Privacy Policy",
+        lead: "For bug reports or questions about apps by NTS Soft Co., Ltd., please contact us by email.",
+        faq: [
+          ["How do I enable a Safari Extension on iOS?", "Open Settings > Apps > Safari > Extensions (iOS 17: Settings > Safari > Extensions), turn on the extension, and allow website access."],
+          ["How do I restore my Pro purchase?", "Open the app and tap 'Restore Purchases' while signed in with the same Apple Account."],
+          ["Refunds", "All App Store purchases and refunds are managed directly by Apple via reportaproblem.apple.com."]
+        ]
+      },
+      ko: {
+        title: "고객지원",
+        company: "엔티에스소프트(주) (NTS Soft Co., Ltd.)",
+        privacyLink: "개인정보 처리방침",
+        lead: "엔티에스소프트(주) 앱 관련 문의나 오류 제보는 아래 이메일로 연락해 주세요.",
+        faq: [
+          ["iOS에서 Safari 확장 프로그램은 어떻게 켜나요?", "설정 > 앱 > Safari > 확장 프로그램 (iOS 17: 설정 > Safari > 확장 프로그램)에서 확장 프로그램을 켜고 웹사이트 접근을 허용해 주세요."],
+          ["Pro 구매를 복원하려면 어떻게 하나요?", "구매 시 사용한 동일한 Apple 계정으로 로그인한 상태에서 앱 내 '구매 복원' 버튼을 눌러주세요."],
+          ["환불 안내", "App Store 결제 및 환불은 Apple(reportaproblem.apple.com)에서 직접 처리됩니다."]
+        ]
+      }
+    };
+
+    function detectLang() {
+      return (navigator.language || "en").toLowerCase().startsWith("ko") ? "ko" : "en";
+    }
+
+    function render(lang) {
+      const doc = DOCS[lang] || DOCS.en;
+      document.documentElement.lang = lang;
+      document.title = `${doc.title} — NTS Soft Co., Ltd.`;
+      document.getElementById("title").textContent = doc.title;
+      document.getElementById("lead").textContent = doc.lead;
+      document.getElementById("company").textContent = doc.company;
+      document.getElementById("privacyLink").textContent = doc.privacyLink;
+      document.getElementById("langSelect").value = lang;
+
+      const box = document.getElementById("faq");
+      box.innerHTML = "";
+      for (const [q, a] of doc.faq) {
+        const h2 = document.createElement("h2");
+        h2.textContent = q;
+        const p = document.createElement("p");
+        p.textContent = a;
+        box.append(h2, p);
+      }
+    }
+
+    document.getElementById("langSelect").addEventListener("change", (e) => render(e.target.value));
+    render(detectLang());
+  </script>
+</body>
+</html>
