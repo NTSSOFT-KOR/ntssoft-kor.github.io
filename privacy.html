@@ -107,26 +107,32 @@
         title: "Privacy Policy",
         company: "NTS Soft Co., Ltd.",
         supportLink: "Support",
-        meta: `Applies to all apps and browser extensions published by NTS Soft Co., Ltd. · Effective ${EFFECTIVE_DATE}`,
+        meta: `PageGlide & PageKeep · NTS Soft Co., Ltd. · Effective ${EFFECTIVE_DATE}`,
         sections: [
-          ["1. No Personal Data Collection", "Our apps and browser extensions (including PageGlide and future releases) do not collect, track, sell, or transmit your personal information, browsing history, passwords, or payment details to our servers. We do not operate a backend analytics or tracking server."],
-          ["2. Local-Only Storage & Deletion", "Your preferences, saved website domains, offline items, and user-configured webhook URLs are stored locally on your device only. You can delete individual items inside the app/extension at any time, or remove all stored data by uninstalling the app."],
-          ["3. User-Initiated External Transfers", "When you explicitly configure an external destination (such as a Discord, ntfy, or custom HTTPS webhook URL) and tap a send action, the app sends the requested content (such as page title, URL, scroll progress, and an optional short text fragment if enabled) directly from your device to the destination you specified. No data passes through NTS Soft Co., Ltd. servers."],
-          ["4. In-App Purchases", "Purchases and purchase restorations are processed solely by Apple App Store (StoreKit) or Google Play. We do not receive or store your credit card or billing information."],
-          ["5. Contact", "If you have questions about this Privacy Policy, please contact us at developer@nts-soft.com."]
+          ["1. What stays on your device", "PageGlide and PageKeep do not send your browsing history, saved pages, passwords or payment details to NTS Soft servers. We do not operate analytics or tracking servers. PageGlide stores preferences, site settings and webhook addresses in local extension storage. PageKeep stores offline HTML, images, folders, bookmarks, hiding rules and its search index on your device. PageKeep stores webhook addresses in the device Keychain."],
+          ["2. Saving and reading pages", "PageKeep may request the original page, images and stylesheets from websites when saving or refreshing a page. Those sites may receive your IP address and the resource address requested. Offline reading and JPG conversion run on your device. PageKeep requests Photos access when you choose to export JPGs."],
+          ["3. Sharing with PageGlide", "When you send a page to a webhook you configured, PageGlide sends the title, URL and reading progress. If you enable resume links, the URL may include a short passage from the page. A QR code can also contain this link."],
+          ["4. Sharing with PageKeep", "When you tap Send, PageKeep sends the page title and original URL to the selected webhook. For Discord, the JPG attachment option can also send images of the saved page. These may show private content from signed-in pages. Check the destination and attachments before sending."],
+          ["5. External destinations", "Both apps send directly to the destination you select, such as Discord, ntfy or a custom HTTPS webhook. Custom webhooks may also receive the send time. These transfers do not pass through NTS Soft servers. The recipient’s privacy and retention policies apply."],
+          ["6. Retention and deletion", "Local items remain until you delete them or clear the relevant local storage. To stop webhook sharing, remove the destination in the app or extension settings. In PageKeep this also removes the saved address from Keychain. You can change website and Photos permissions in system or browser settings. Delete exported images in Photos and previously sent messages or attachments at the destination, or contact the recipient. Deleting a local item does not delete these copies."],
+          ["7. Purchases", "Apple processes App Store purchases and restores. We do not receive your card or billing details."],
+          ["8. Support and this website", "If you email developer@nts-soft.com, we receive your address and the information you include so we can respond. Contact us there for privacy or deletion requests. Do not include passwords or webhook URLs. GitHub Pages hosts this site and logs visitor IP addresses for security."]
         ]
       },
       ko: {
         title: "개인정보 처리방침",
         company: "엔티에스소프트(주) (NTS Soft Co., Ltd.)",
         supportLink: "고객지원",
-        meta: `엔티에스소프트(주)가 제공하는 모든 앱 및 브라우저 확장 프로그램에 적용됩니다 · 시행일: ${EFFECTIVE_DATE}`,
+        meta: `PageGlide 및 PageKeep · 엔티에스소프트(주) · 시행일: ${EFFECTIVE_DATE}`,
         sections: [
-          ["1. 개인정보를 수집하지 않습니다", "엔티에스소프트(주)의 앱 및 확장 프로그램(PageGlide 등)은 사용자의 개인정보, 브라우징 기록, 비밀번호, 결제 정보를 당사 서버로 수집·저장·추적·제공하지 않습니다. 별도의 분석 또는 추적 서버를 운영하지 않습니다."],
-          ["2. 기기 내 로컬 저장 및 삭제", "사용자 설정, 저장된 사이트 목록, 오프라인 보관 항목 및 사용자가 직접 입력한 Webhook URL은 오직 사용자 기기 내부에만 저장됩니다. 앱/확장 내에서 언제든 개별 삭제할 수 있으며, 앱 삭제 시 모든 로컬 데이터가 함께 삭제됩니다."],
-          ["3. 사용자 주도의 외부 전송", "사용자가 직접 외부 수신 주소(Discord, ntfy 또는 커스텀 HTTPS Webhook URL 등)를 등록하고 전송 버튼을 누른 경우에 한해, 페이지 제목·URL·진행률(이어보기 위치 옵션 활성화 시 본문 일부 구절 포함)이 사용자 기기에서 지정된 수신 주소로 직접 전송됩니다. 당사 서버를 경유하지 않습니다."],
-          ["4. 인앱결제", "유료 결제 및 구매 복원은 Apple App Store(StoreKit) 또는 Google Play에서 직접 처리되며, 당사는 사용자의 결제 수단 정보를 열람하거나 저장하지 않습니다."],
-          ["5. 문의처", "개인정보 처리방침과 관련한 문의는 developer@nts-soft.com 으로 연락해 주시기 바랍니다."]
+          ["1. 기기에 저장되는 정보", "PageGlide와 PageKeep은 방문 기록, 저장한 페이지, 비밀번호, 결제 정보를 엔티에스소프트(주) 서버로 보내지 않습니다. 당사는 분석·추적 서버를 운영하지 않습니다. PageGlide는 환경 설정, 사이트별 설정, Webhook 주소를 확장 프로그램의 로컬 저장소에 보관합니다. PageKeep은 오프라인 HTML, 이미지, 폴더, 책갈피, 요소 가리기 규칙과 검색 색인을 기기에 저장하고, Webhook 주소는 기기 키체인에 보관합니다."],
+          ["2. 페이지 저장과 열람", "PageKeep은 페이지를 저장하거나 갱신할 때 원본 웹사이트와 관련 사이트에 페이지, 이미지, 스타일시트를 요청할 수 있습니다. 이때 해당 사이트에 IP 주소와 요청한 자료의 주소가 전달될 수 있습니다. 오프라인 열람과 JPG 변환은 기기에서 이루어집니다. JPG를 사진 앱으로 내보낼 때 사진 접근 권한을 요청합니다."],
+          ["3. PageGlide에서 공유하는 정보", "직접 등록한 Webhook으로 페이지를 보내면 제목, URL, 읽기 진행률이 전송됩니다. 이어보기 옵션을 켜면 링크에 본문의 짧은 구절이 포함될 수 있습니다. QR 코드에도 이 링크가 담길 수 있습니다."],
+          ["4. PageKeep에서 공유하는 정보", "전송을 누르면 선택한 Webhook으로 페이지 제목과 원본 URL을 보냅니다. Discord 전송 시 JPG 첨부 옵션을 켜면 저장한 페이지의 이미지도 함께 보냅니다. 로그인 후에만 볼 수 있는 내용이 이미지에 담길 수 있으므로 전송 전에 수신처와 첨부 내용을 확인해 주세요."],
+          ["5. 외부 수신처", "두 앱 모두 사용자가 선택한 Discord, ntfy 또는 사용자 지정 HTTPS Webhook으로 직접 전송합니다. 사용자 지정 Webhook에는 전송 시각도 포함될 수 있습니다. 전송 내용은 당사 서버를 거치지 않으며 수신처의 개인정보 처리방침과 보관 정책이 적용됩니다."],
+          ["6. 보관과 삭제", "기기에 저장한 항목은 직접 삭제하거나 해당 로컬 저장소를 비울 때까지 보관됩니다. Webhook 공유를 중단하려면 앱이나 확장 프로그램 설정에서 수신처를 삭제하세요. PageKeep에서는 키체인에 저장한 해당 주소도 삭제됩니다. 웹사이트 및 사진 접근 권한은 기기나 브라우저 설정에서 변경할 수 있습니다. 내보낸 사진은 사진 앱에서, 이미 전송한 메시지와 첨부 파일은 수신처에서 삭제하거나 수신처에 삭제를 요청하세요. 기기에서 원본을 지워도 이 사본은 삭제되지 않습니다."],
+          ["7. 인앱 결제", "App Store 결제 및 구매 복원은 Apple이 처리합니다. 당사는 카드 정보나 청구 정보를 받지 않습니다."],
+          ["8. 고객지원 및 웹사이트", "developer@nts-soft.com으로 문의하면 답변을 위해 발신 이메일 주소와 문의 내용을 받습니다. 개인정보 문의나 삭제 요청도 이 주소로 보내 주세요. 비밀번호와 Webhook 주소는 보내지 마세요. 이 사이트는 GitHub Pages에서 호스팅하며 GitHub는 보안을 위해 방문자의 IP 주소를 기록합니다."]
         ]
       }
     };
