@@ -101,13 +101,13 @@
   </main>
 
   <script>
-    const EFFECTIVE_DATE = "2026-12-28";
+    const EFFECTIVE_DATE = "2026-12-30";
     const DOCS = {
       en: {
         title: "Privacy Policy",
         company: "NTS Soft Co., Ltd.",
         supportLink: "Support",
-        meta: `PageGlide · PageBox · PageWipe · NTS Soft Co., Ltd. · Effective ${EFFECTIVE_DATE}`,
+        meta: `PageGlide · PageBox · PageWipe · PageAura · NTS Soft Co., Ltd. · Effective ${EFFECTIVE_DATE}`,
         sections: [
           ["1. What stays on your device", "Our apps do not send your browsing history, saved pages, passwords or payment details to NTS Soft servers. We do not operate analytics or tracking servers. PageGlide stores preferences, site settings and webhook addresses in local extension storage. PageBox stores offline HTML, images, folders, bookmarks, hiding rules and its search index on your device. PageBox stores webhook addresses in the device Keychain."],
           ["2. Saving and reading pages", "PageBox may request the original page, images and stylesheets from websites when saving or refreshing a page. Those sites may receive your IP address and the resource address requested. Offline reading and JPG conversion run on your device. PageBox requests Photos access when you choose to export JPGs."],
@@ -115,26 +115,28 @@
           ["4. Sharing with PageBox", "When you tap Send, PageBox sends the page title and original URL to the selected webhook. For Discord, the JPG attachment option can also send images of the saved page. These may show private content from signed-in pages. Check the destination and attachments before sending."],
           ["5. External destinations", "PageGlide and PageBox send directly to the destination you select, such as Discord, ntfy or a custom HTTPS webhook. Custom webhooks may also receive the send time. These transfers do not pass through NTS Soft servers. The recipient’s privacy and retention policies apply."],
           ["6. PageWipe edits and site access", "PageWipe analyzes pages on your device. It does not collect or share page content, browsing history or usage statistics. Temporary edits disappear when you reload. To apply rules automatically, allow access to the site in Safari. Saved site patterns, element selectors and rule settings stay in Safari extension storage until you delete them in Save & manage. You can revoke site access in Safari settings."],
-          ["7. Retention and deletion", "Local items remain until you delete them or clear the relevant local storage. To stop webhook sharing, remove the destination in the app or extension settings. In PageBox this also removes the saved address from Keychain. You can change website and Photos permissions in system or browser settings. Delete exported images in Photos and previously sent messages or attachments at the destination, or contact the recipient. Deleting a local item does not delete these copies."],
-          ["8. Purchases", "Apple processes App Store purchases and restores. We do not receive your card or billing details. PageWipe and its Safari extension share purchase status and related dates on the device."],
-          ["9. Support and this website", "If you email developer@nts-soft.com, we receive your address and the information you include so we can respond. Contact us there for privacy or deletion requests. Do not include passwords or webhook URLs. GitHub Pages hosts this site and logs visitor IP addresses for security."]
+          ["7. PageAura themes and site access", "PageAura draws effects on websites you allow in Safari. It does not read page text or form entries, store browsing history, request your location or contact a weather service. The app and extension share your on/off setting, light and dark theme choices and seasonal settings on your device. Seasonal effects use the date on your device. You can revoke website access in Safari settings."],
+          ["8. Retention and deletion", "Local items remain until you delete them or clear the relevant local storage. To stop webhook sharing, remove the destination in the app or extension settings. In PageBox this also removes the saved address from Keychain. You can change website and Photos permissions in system or browser settings. Delete exported images in Photos and previously sent messages or attachments at the destination, or contact the recipient. Deleting a local item does not delete these copies."],
+          ["9. Purchases", "Apple processes App Store purchases and restores. We do not receive your card or billing details. PageWipe and PageAura each share purchase status and related dates with their own Safari extension on the device. PageAura also uses the original download date to determine trial access."],
+          ["10. Support and this website", "If you email developer@nts-soft.com, we receive your address and the information you include so we can respond. Contact us there for privacy or deletion requests. Do not include passwords or webhook URLs. GitHub Pages hosts this site and logs visitor IP addresses for security."]
         ]
       },
       ko: {
         title: "개인정보 처리방침",
         company: "엔티에스소프트(주) (NTS Soft Co., Ltd.)",
         supportLink: "고객지원",
-        meta: `PageGlide · PageBox · PageWipe · 엔티에스소프트(주) · 시행일: ${EFFECTIVE_DATE}`,
+        meta: `PageGlide · PageBox · PageWipe · PageAura · 엔티에스소프트(주) · 시행일: ${EFFECTIVE_DATE}`,
         sections: [
-          ["1. 기기에 저장되는 정보", "세 앱 모두 방문 기록, 저장한 페이지, 비밀번호, 결제 정보를 엔티에스소프트(주) 서버로 보내지 않습니다. 당사는 분석·추적 서버를 운영하지 않습니다. PageGlide는 환경 설정, 사이트별 설정, Webhook 주소를 확장 프로그램의 로컬 저장소에 보관합니다. PageBox는 오프라인 HTML, 이미지, 폴더, 책갈피, 요소 가리기 규칙과 검색 색인을 기기에 저장하고, Webhook 주소는 기기 키체인에 보관합니다."],
+          ["1. 기기에 저장되는 정보", "당사 앱은 방문 기록, 저장한 페이지, 비밀번호, 결제 정보를 엔티에스소프트(주) 서버로 보내지 않습니다. 당사는 분석·추적 서버를 운영하지 않습니다. PageGlide는 환경 설정, 사이트별 설정, Webhook 주소를 확장 프로그램의 로컬 저장소에 보관합니다. PageBox는 오프라인 HTML, 이미지, 폴더, 책갈피, 요소 가리기 규칙과 검색 색인을 기기에 저장하고, Webhook 주소는 기기 키체인에 보관합니다."],
           ["2. 페이지 저장과 열람", "PageBox는 페이지를 저장하거나 갱신할 때 원본 웹사이트와 관련 사이트에 페이지, 이미지, 스타일시트를 요청할 수 있습니다. 이때 해당 사이트에 IP 주소와 요청한 자료의 주소가 전달될 수 있습니다. 오프라인 열람과 JPG 변환은 기기에서 이루어집니다. JPG를 사진 앱으로 내보낼 때 사진 접근 권한을 요청합니다."],
           ["3. PageGlide에서 공유하는 정보", "직접 등록한 Webhook으로 페이지를 보내면 제목, URL, 읽기 진행률이 전송됩니다. 이어보기 옵션을 켜면 링크에 본문의 짧은 구절이 포함될 수 있습니다. QR 코드에도 이 링크가 담길 수 있습니다."],
           ["4. PageBox에서 공유하는 정보", "전송을 누르면 선택한 Webhook으로 페이지 제목과 원본 URL을 보냅니다. Discord 전송 시 JPG 첨부 옵션을 켜면 저장한 페이지의 이미지도 함께 보냅니다. 로그인 후에만 볼 수 있는 내용이 이미지에 담길 수 있으므로 전송 전에 수신처와 첨부 내용을 확인해 주세요."],
           ["5. 외부 수신처", "PageGlide와 PageBox는 사용자가 선택한 Discord, ntfy 또는 사용자 지정 HTTPS Webhook으로 직접 전송합니다. 사용자 지정 Webhook에는 전송 시각도 포함될 수 있습니다. 전송 내용은 당사 서버를 거치지 않으며 수신처의 개인정보 처리방침과 보관 정책이 적용됩니다."],
           ["6. PageWipe 편집과 사이트 접근", "PageWipe는 웹페이지를 기기에서 분석하며 페이지 내용, 방문 기록, 사용 통계를 수집하거나 외부에 공유하지 않습니다. 임시 편집은 새로고침하면 사라집니다. 규칙을 자동으로 적용하려면 Safari에서 해당 사이트 접근을 허용해 주세요. 사이트 주소 패턴, 요소 선택자, 규칙 설정은 ‘기억 및 관리’에서 삭제할 때까지 Safari 확장 프로그램 저장소에 남습니다. 사이트 접근 권한은 Safari 설정에서 철회할 수 있습니다."],
-          ["7. 보관과 삭제", "기기에 저장한 항목은 직접 삭제하거나 해당 로컬 저장소를 비울 때까지 보관됩니다. Webhook 공유를 중단하려면 앱이나 확장 프로그램 설정에서 수신처를 삭제하세요. PageBox에서는 키체인에 저장한 해당 주소도 삭제됩니다. 웹사이트 및 사진 접근 권한은 기기나 브라우저 설정에서 변경할 수 있습니다. 내보낸 사진은 사진 앱에서, 이미 전송한 메시지와 첨부 파일은 수신처에서 삭제하거나 수신처에 삭제를 요청하세요. 기기에서 원본을 지워도 이 사본은 삭제되지 않습니다."],
-          ["8. 인앱 결제", "App Store 결제 및 구매 복원은 Apple이 처리합니다. 당사는 카드 정보나 청구 정보를 받지 않습니다. PageWipe 앱과 Safari 확장 프로그램은 기기 안에서 구매 상태와 관련 날짜를 공유합니다."],
-          ["9. 고객지원 및 웹사이트", "developer@nts-soft.com으로 문의하면 답변을 위해 발신 이메일 주소와 문의 내용을 받습니다. 개인정보 문의나 삭제 요청도 이 주소로 보내 주세요. 비밀번호와 Webhook 주소는 보내지 마세요. 이 사이트는 GitHub Pages에서 호스팅하며 GitHub는 보안을 위해 방문자의 IP 주소를 기록합니다."]
+          ["7. PageAura 테마와 사이트 접근", "PageAura는 Safari에서 접근을 허용한 웹사이트에 효과를 표시합니다. 페이지 본문이나 입력란의 내용을 읽지 않으며 방문 기록을 저장하지 않습니다. 위치 권한을 요청하거나 날씨 서비스에 접속하지 않습니다. 앱과 확장 프로그램은 효과 켜기·끄기, 라이트·다크 모드별 테마, 시즌 자동 적용 설정을 기기에 저장하고 공유합니다. 시즌 효과는 기기의 날짜를 기준으로 적용합니다. Safari 설정에서 사이트 접근 권한을 철회할 수 있습니다."],
+          ["8. 보관과 삭제", "기기에 저장한 항목은 직접 삭제하거나 해당 로컬 저장소를 비울 때까지 보관됩니다. Webhook 공유를 중단하려면 앱이나 확장 프로그램 설정에서 수신처를 삭제하세요. PageBox에서는 키체인에 저장한 해당 주소도 삭제됩니다. 웹사이트 및 사진 접근 권한은 기기나 브라우저 설정에서 변경할 수 있습니다. 내보낸 사진은 사진 앱에서, 이미 전송한 메시지와 첨부 파일은 수신처에서 삭제하거나 수신처에 삭제를 요청하세요. 기기에서 원본을 지워도 이 사본은 삭제되지 않습니다."],
+          ["9. 인앱 결제", "App Store 결제 및 구매 복원은 Apple이 처리합니다. 당사는 카드 정보나 청구 정보를 받지 않습니다. PageWipe와 PageAura는 각각 기기에서 해당 앱의 Safari 확장 프로그램과 구매 상태 및 관련 날짜를 공유합니다. PageAura는 최초 다운로드 날짜를 기준으로 체험 기간을 계산합니다."],
+          ["10. 고객지원 및 웹사이트", "developer@nts-soft.com으로 문의하면 답변을 위해 발신 이메일 주소와 문의 내용을 받습니다. 개인정보 문의나 삭제 요청도 이 주소로 보내 주세요. 비밀번호와 Webhook 주소는 보내지 마세요. 이 사이트는 GitHub Pages에서 호스팅하며 GitHub는 보안을 위해 방문자의 IP 주소를 기록합니다."]
         ]
       }
     };
